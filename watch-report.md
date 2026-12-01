@@ -1,27 +1,10 @@
 # Conference source watch report
 
 ## Pages with changes
-- **ESSERC 2026** changed: https://www.esserc2026.org/papers
-  - old hash: `034a0b9497cf0f52`; new hash: `6c60c9b37ee8b455`
-- **ISCA 2026** changed: https://iscaconf.org/isca2026/
-  - old hash: `ab1560fe2de14719`; new hash: `582f37ab5033ba3c`
-  - keyword-hit changes: June 27
-- **ISCA 2026** changed: https://iscaconf.org/isca2026/submit/callforpapers.php
-  - old hash: `ab1560fe2de14719`; new hash: `8815faa2e82843b1`
-  - keyword-hit changes: Important Dates, Full Paper Deadline, June 27
+- **VLSI Symposium 2026** changed: https://www.vlsisymposium.org/
+  - old hash: `802cc5e53b0a31d5`; new hash: `a2535ceec0e013fb`
 - **HPCA 2027** changed: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
-  - old hash: `1829336712480500`; new hash: `53dc9cfb412a5e13`
-- **ASPLOS 2027** changed: https://www.asplos-conference.org/asplos2027/cfp/
-  - old hash: `ab1560fe2de14719`; new hash: `5ce307d72ba6c602`
-  - keyword-hit changes: Full paper submission, April 15, 2026, September 9, 2026
-- **ASPLOS 2027** changed: https://www.asplos-conference.org/
-  - old hash: `ab1560fe2de14719`; new hash: `b569eb8c43e44207`
-- **MICRO 2026** changed: https://www.microarch.org/micro59/
-  - old hash: `ab1560fe2de14719`; new hash: `52fb79af0efa2cd5`
-  - keyword-hit changes: Abstract Deadline, Full Paper Deadline, October 31
-- **MICRO 2026** changed: https://www.microarch.org/micro59/submit/papers.php
-  - old hash: `ab1560fe2de14719`; new hash: `2d41e8b8a5b37f3d`
-  - keyword-hit changes: Abstract Deadline, Full Paper Deadline, October 31
+  - old hash: `53dc9cfb412a5e13`; new hash: `6f8dbb4dd9354437`
 
 ## Fetch errors
 - **ISSCC 2027**: https://www.isscc.org/paper-submission — `HTTP Error 404: Not Found`
