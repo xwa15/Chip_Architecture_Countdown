@@ -1,10 +1,8 @@
 # Conference source watch report
 
 ## Pages with changes
-- **A-SSCC / ASSCC 2026** changed: https://www.a-sscc2026.org/
-  - old hash: `d61001e419295656`; new hash: `ccfecc6fa8c043e9`
 - **HPCA 2027** changed: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
-  - old hash: `d91c816371c75f80`; new hash: `c242d9d9cd396ba0`
+  - old hash: `c242d9d9cd396ba0`; new hash: `3735451d75bbe131`
   - keyword-hit changes: Paper Registration and Abstract Submission, Paper Submission
 
 ## Fetch errors
