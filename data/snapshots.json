@@ -24,7 +24,7 @@
       "Late News": false,
       "JUNE 14-18, 2026": false
     },
-    "checkedAt": 1797656398
+    "checkedAt": 1797742253
   },
   "vlsi-2026::https://www.vlsisymposium.org/call-for-papers/": {
     "hash": "5db36528379058fc",
@@ -42,7 +42,7 @@
       "APRIL 10, 2026": false,
       "September 7-10, 2026": true
     },
-    "checkedAt": 1797656398
+    "checkedAt": 1797742253
   },
   "esserc-2026::https://www.esserc2026.org/papers": {
     "hash": "034a0b9497cf0f52",
@@ -51,7 +51,7 @@
       "APRIL 10, 2026": true,
       "September 7-10, 2026": false
     },
-    "checkedAt": 1797656398
+    "checkedAt": 1797742253
   },
   "esserc-2026::https://www.esserc2026.org/venue": {
     "hash": "45e5d8841a7e6712",
@@ -60,7 +60,7 @@
       "APRIL 10, 2026": false,
       "September 7-10, 2026": false
     },
-    "checkedAt": 1797656398
+    "checkedAt": 1797742253
   },
   "asscc-2026::https://www.a-sscc2026.org/": {
     "hash": "ccfecc6fa8c043e9",
@@ -69,7 +69,7 @@
       "June 14, 2026": false,
       "The Lin Hotel": false
     },
-    "checkedAt": 1797570581
+    "checkedAt": 1797742255
   },
   "asscc-2026::https://www.a-sscc2026.org/venue-for-the-conference": {
     "hash": "dc99878bed8d6bf5",
@@ -78,69 +78,69 @@
       "June 14, 2026": false,
       "The Lin Hotel": true
     },
-    "checkedAt": 1797570582
+    "checkedAt": 1797742256
   },
   "isca-2026::https://iscaconf.org/isca2026/": {
-    "hash": "ab1560fe2de14719",
+    "hash": "582f37ab5033ba3c",
     "keywords": {
       "Important Dates": false,
       "Full Paper Deadline": false,
-      "June 27": false
+      "June 27": true
     },
-    "checkedAt": 1797656400
+    "checkedAt": 1797742256
   },
   "isca-2026::https://iscaconf.org/isca2026/submit/callforpapers.php": {
-    "hash": "ab1560fe2de14719",
+    "hash": "8815faa2e82843b1",
     "keywords": {
-      "Important Dates": false,
-      "Full Paper Deadline": false,
-      "June 27": false
+      "Important Dates": true,
+      "Full Paper Deadline": true,
+      "June 27": true
     },
-    "checkedAt": 1797656400
+    "checkedAt": 1797742256
   },
   "hpca-2027::https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference": {
-    "hash": "1969e1e58d9887b6",
+    "hash": "43d956170deafec1",
     "keywords": {
       "Paper Registration and Abstract Submission": true,
       "Paper Submission": true,
       "under construction": false
     },
-    "checkedAt": 1797656401
+    "checkedAt": 1797742257
   },
   "asplos-2027-april::https://www.asplos-conference.org/asplos2027/cfp/": {
-    "hash": "ab1560fe2de14719",
+    "hash": "77d65839a3fb72b4",
     "keywords": {
-      "Full paper submission": false,
-      "April 15, 2026": false,
-      "September 9, 2026": false
+      "Full paper submission": true,
+      "April 15, 2026": true,
+      "September 9, 2026": true
     },
-    "checkedAt": 1797656401
+    "checkedAt": 1797742257
   },
   "asplos-2027-april::https://www.asplos-conference.org/": {
-    "hash": "ab1560fe2de14719",
+    "hash": "0b08b99168695961",
     "keywords": {
       "Full paper submission": false,
       "April 15, 2026": false,
       "September 9, 2026": false
     },
-    "checkedAt": 1797656401
+    "checkedAt": 1797742257
   },
   "micro-2026::https://www.microarch.org/micro59/": {
-    "hash": "ab1560fe2de14719",
+    "hash": "52fb79af0efa2cd5",
     "keywords": {
-      "Abstract Deadline": false,
-      "Full Paper Deadline": false,
-      "October 31": false
+      "Abstract Deadline": true,
+      "Full Paper Deadline": true,
+      "October 31": true
     },
-    "checkedAt": 1797656401
+    "checkedAt": 1797742257
   },
   "micro-2026::https://www.microarch.org/micro59/submit/papers.php": {
-    "hash": "ab1560fe2de14719",
+    "hash": "2d41e8b8a5b37f3d",
     "keywords": {
-      "Abstract Deadline": false,
-      "Full Paper Deadline": false,
-      "October 31": false
+      "Abstract Deadline": true,
+      "Full Paper Deadline": true,
+      "October 31": true
     },
-    "checkedAt": 1797656401
+    "checkedAt": 1797742258
   }
 }
