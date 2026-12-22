@@ -2,7 +2,7 @@
 
 ## Pages with changes
 - **HPCA 2027** changed: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
-  - old hash: `43d956170deafec1`; new hash: `7a4cacdac0165cfb`
+  - old hash: `7a4cacdac0165cfb`; new hash: `5ea18fd037517778`
 
 ## Fetch errors
 - **ISSCC 2027**: https://www.isscc.org/paper-submission — `HTTP Error 404: Not Found`
