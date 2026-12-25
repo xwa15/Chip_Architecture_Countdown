@@ -18,13 +18,13 @@
     "checkedAt": 1782793339
   },
   "vlsi-2026::https://www.vlsisymposium.org/": {
-    "hash": "14999efb58cb8122",
+    "hash": "2c40673d46d96d07",
     "keywords": {
       "Submission Deadline": true,
       "Late News": false,
       "JUNE 14-18, 2026": false
     },
-    "checkedAt": 1798005129
+    "checkedAt": 1798177854
   },
   "vlsi-2026::https://www.vlsisymposium.org/call-for-papers/": {
     "hash": "5db36528379058fc",
@@ -42,7 +42,7 @@
       "APRIL 10, 2026": false,
       "September 7-10, 2026": true
     },
-    "checkedAt": 1798091837
+    "checkedAt": 1798177854
   },
   "esserc-2026::https://www.esserc2026.org/papers": {
     "hash": "034a0b9497cf0f52",
@@ -51,7 +51,7 @@
       "APRIL 10, 2026": true,
       "September 7-10, 2026": false
     },
-    "checkedAt": 1798091838
+    "checkedAt": 1798177854
   },
   "esserc-2026::https://www.esserc2026.org/venue": {
     "hash": "45e5d8841a7e6712",
@@ -60,7 +60,7 @@
       "APRIL 10, 2026": false,
       "September 7-10, 2026": false
     },
-    "checkedAt": 1798091838
+    "checkedAt": 1798177854
   },
   "asscc-2026::https://www.a-sscc2026.org/": {
     "hash": "ccfecc6fa8c043e9",
@@ -87,7 +87,7 @@
       "Full Paper Deadline": false,
       "June 27": false
     },
-    "checkedAt": 1798091839
+    "checkedAt": 1798177860
   },
   "isca-2026::https://iscaconf.org/isca2026/submit/callforpapers.php": {
     "hash": "ab1560fe2de14719",
@@ -96,16 +96,16 @@
       "Full Paper Deadline": false,
       "June 27": false
     },
-    "checkedAt": 1798091839
+    "checkedAt": 1798177860
   },
   "hpca-2027::https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference": {
-    "hash": "578545189e136306",
+    "hash": "2b7d756ef8507a6f",
     "keywords": {
       "Paper Registration and Abstract Submission": true,
       "Paper Submission": true,
       "under construction": false
     },
-    "checkedAt": 1798091841
+    "checkedAt": 1798177861
   },
   "asplos-2027-april::https://www.asplos-conference.org/asplos2027/cfp/": {
     "hash": "ab1560fe2de14719",
@@ -114,7 +114,7 @@
       "April 15, 2026": false,
       "September 9, 2026": false
     },
-    "checkedAt": 1798091841
+    "checkedAt": 1798177862
   },
   "asplos-2027-april::https://www.asplos-conference.org/": {
     "hash": "ab1560fe2de14719",
@@ -123,7 +123,7 @@
       "April 15, 2026": false,
       "September 9, 2026": false
     },
-    "checkedAt": 1798091841
+    "checkedAt": 1798177862
   },
   "micro-2026::https://www.microarch.org/micro59/": {
     "hash": "ab1560fe2de14719",
@@ -132,7 +132,7 @@
       "Full Paper Deadline": false,
       "October 31": false
     },
-    "checkedAt": 1798091842
+    "checkedAt": 1798177862
   },
   "micro-2026::https://www.microarch.org/micro59/submit/papers.php": {
     "hash": "ab1560fe2de14719",
@@ -141,6 +141,6 @@
       "Full Paper Deadline": false,
       "October 31": false
     },
-    "checkedAt": 1798091842
+    "checkedAt": 1798177862
   }
 }
