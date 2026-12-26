@@ -1,14 +1,27 @@
 # Conference source watch report
 
 ## Pages with changes
-- **VLSI Symposium 2026** changed: https://www.vlsisymposium.org/
-  - old hash: `14999efb58cb8122`; new hash: `2c40673d46d96d07`
+- **ISCA 2026** changed: https://iscaconf.org/isca2026/
+  - old hash: `ab1560fe2de14719`; new hash: `582f37ab5033ba3c`
+  - keyword-hit changes: June 27
+- **ISCA 2026** changed: https://iscaconf.org/isca2026/submit/callforpapers.php
+  - old hash: `ab1560fe2de14719`; new hash: `8815faa2e82843b1`
+  - keyword-hit changes: Important Dates, Full Paper Deadline, June 27
 - **HPCA 2027** changed: https://conf.researchr.org/track/hpca-2027/hpca-2027-main-conference
-  - old hash: `578545189e136306`; new hash: `2b7d756ef8507a6f`
+  - old hash: `2b7d756ef8507a6f`; new hash: `d2c8ba2b7a2f96ff`
+- **ASPLOS 2027** changed: https://www.asplos-conference.org/asplos2027/cfp/
+  - old hash: `ab1560fe2de14719`; new hash: `77d65839a3fb72b4`
+  - keyword-hit changes: Full paper submission, April 15, 2026, September 9, 2026
+- **ASPLOS 2027** changed: https://www.asplos-conference.org/
+  - old hash: `ab1560fe2de14719`; new hash: `0b08b99168695961`
+- **MICRO 2026** changed: https://www.microarch.org/micro59/
+  - old hash: `ab1560fe2de14719`; new hash: `52fb79af0efa2cd5`
+  - keyword-hit changes: Abstract Deadline, Full Paper Deadline, October 31
+- **MICRO 2026** changed: https://www.microarch.org/micro59/submit/papers.php
+  - old hash: `ab1560fe2de14719`; new hash: `2d41e8b8a5b37f3d`
+  - keyword-hit changes: Abstract Deadline, Full Paper Deadline, October 31
 
 ## Fetch errors
 - **ISSCC 2027**: https://www.isscc.org/paper-submission — `HTTP Error 404: Not Found`
 - **ISSCC 2027**: https://www.isscc.org/call-for-papers-overview — `HTTP Error 404: Not Found`
 - **VLSI Symposium 2026**: https://www.vlsisymposium.org/call-for-papers/ — `HTTP Error 404: Not Found`
-- **A-SSCC / ASSCC 2026**: https://www.a-sscc2026.org/ — `HTTP Error 403: Forbidden`
-- **A-SSCC / ASSCC 2026**: https://www.a-sscc2026.org/venue-for-the-conference — `HTTP Error 403: Forbidden`
